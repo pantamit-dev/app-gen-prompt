@@ -1,0 +1,5 @@
+{
+  "name": "GAS Prompt Architect",
+  "description": "A specialized tool to generate high-quality Thai prompts for building Google Apps Script web applications with Google Sheets and Drive integration.",
+  "requestFramePermissions": []
+}
